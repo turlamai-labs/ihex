@@ -1,5 +1,7 @@
 #lang info
 
+(define name "ihex")
+
 (define version "0.1")
 ;; Multi-collection package shape: the collection is the `ihex/` subdirectory.
 (define collection 'multi)
