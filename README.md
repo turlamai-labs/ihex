@@ -58,7 +58,7 @@ start-linear record.
 
 ## API documentation and development
 
-The [Scribble API reference](ihex/scribblings/ihex.scrbl) defines the
+The [Scribble API reference](ihex-doc/scribblings/ihex.scrbl) defines the
 record model, accepted record types, exact parser and writer contracts, address
 windows and error conditions. Its quickstart uses `scribble/example` and is
 evaluated during documentation builds. The

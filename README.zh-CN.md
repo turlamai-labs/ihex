@@ -43,7 +43,7 @@ raco pkg install ihex
 ## API 文档与开发
 
 完整的记录模型、记录类型、解析和写入契约、地址窗口及错误处理请查阅
-[Scribble API 文档](ihex/scribblings/ihex.scrbl)；文档中的
+[Scribble API 文档](ihex-doc/scribblings/ihex.scrbl)；文档中的
 `scribble/example` 会在构建时真实执行。
 [独立入门示例](ihex/examples/quickstart.rkt)用合成数据验证上面的映像往返和入口地址。
 

@@ -13,4 +13,4 @@
 ;; Documentation is declared in ihex/info.rkt (collection level) — `raco
 ;; setup` only discovers scribblings from a collection's own info.rkt for
 ;; `collection 'multi` packages.
-(define test-omit-paths '("ihex/scribblings"))
+(define test-omit-paths '("ihex-doc"))
